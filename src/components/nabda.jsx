@@ -8,16 +8,18 @@ export default function Nabda() {
 <>
 
 
+
     {/* container-1  */}
-        <div>
-
-  <img className="container-8" src="/img/nabda-img/logonabda.webp" 
+    <img className="container-8" src="/img/nabda-img/logonabda.webp" 
   alt="Nabda" />
-<img className="image-A" src="/img/nabda-img/b6c49f1f059ecf44f10de2b639be0a6a.jpg" alt="" /> 
-
+ <div className="container-1">
+ 
+<h1>Bienvenue sur Nabda</h1>
+<p className="Paragraphe-8">Nabda est une plateforme dédiée au sport,  <br />
+    au bien-être et à la vie active. Elle permet aux utilisateurs de découvrir <br />
+    différentes activités sportives, de participer à des événements et de trouver <br />
+    des activités adaptées à leurs envies et à leur niveau.</p>
     </div>
-
-
     
     {/* container-2 */}
 
@@ -26,11 +28,12 @@ export default function Nabda() {
       
 
 <h1 className="Titre-2">Découvrez le Club NABDA et Développez Votre Potentiel</h1>
-<p className="Paragraphe-2">Rejoignez le Club NABDA et participez à des activités sportives, <br />
+<p id="Paragraphe-2">Rejoignez le Club NABDA et participez à des activités sportives, <br />
     culturelles et sociales dans un environnement dynamique et convivial. <br />
     Le club accompagne les jeunes dans leur développement personnel, encourage l'esprit d'équipe <br />
      et favorise l'épanouissement à travers différentes activités.</p>
-       </div>
+       
+  </div>
 
 
     {/* container-3 */}

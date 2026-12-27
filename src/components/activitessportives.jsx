@@ -7,23 +7,19 @@ export default function Activitessportives() {
 <>
 
 
+    
+
     {/* container-1  */}
-        <div>
-
-  <img className="container-8" src="/img/nabda-img/logonabda.webp" 
+    <img className="container-8" src="/img/nabda-img/logonabda.webp" 
   alt="Nabda" />
-<img className="image-A" src="/img/nabda-img/b6c49f1f059ecf44f10de2b639be0a6a.jpg" alt="" /> 
-
-    </div>
-
- <div className="container-2">
+ <div className="container-1">
+ 
 <h1>Bienvenue sur Nabda</h1>
 <p className="Paragraphe-8">Nabda est une plateforme dédiée au sport,  <br />
     au bien-être et à la vie active. Elle permet aux utilisateurs de découvrir <br />
     différentes activités sportives, de participer à des événements et de trouver <br />
     des activités adaptées à leurs envies et à leur niveau.</p>
     </div>
-
 
     
     {/* container-2 */}

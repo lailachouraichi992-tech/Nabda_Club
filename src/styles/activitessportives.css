@@ -16,19 +16,17 @@
 
 #container-1{
 
-    background-image: url("/img/nabda-img/b6c49f1f059ecf44f10de2b639be0a6a.jpg");
+     background-image: url("/img/nabda-img/b6c49f1f059ecf44f10de2b639be0a6a.jpg");
     background-size: cover;
     background-position: center;
     border: 5px solid rgb(225, 84, 62);
     background-repeat: no-repeat;
-    width: 1280px ;
-    height: 600px;
-    margin-left: 180px;
+    width:1480px ;
+    height: 500px;
     font-size: 30px;
     padding-top: 100px;
-    padding-left: 20px;
+    padding-left: 80px;
     color: white;
-
 }
 
 
@@ -273,14 +271,6 @@ h6{
     color: BLACK;
 
 }
-
-
-
-
-
-
-
-
 
 
 .Title-5{ 
