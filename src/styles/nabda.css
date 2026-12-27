@@ -1,18 +1,23 @@
 
   
-.image-A{
-
-    margin-right: auto;
-    margin-left: auto;
-    padding-right: auto;
-    padding-left: auto;
+#image-A {
+    display: block;
+    width: 100%;
+    max-width: 1300px;
+    height: auto;
+    margin: 0 auto;
     background-position: center;
-    width:1000px ;
-    height: 500px;
-    margin-left: 50px;
-  
-    }
+    object-fit: contain;
+}
 
+@media (max-width: 600px) {
+    #image-A {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+}
 #container-8{
 
     background-image: url("public/img/nabda-img/logonabda.webp");
@@ -29,7 +34,15 @@
 
   
 }
-      
+ 
+@media (max-width: 410px) {
+    #container-8 {
+        width: 100%;
+        max-width: 100%;
+        
+        text-align: center;
+    }
+}     
 .Paragraphe-8{
     text-align: center;
     font-size: 40px;
@@ -72,6 +85,17 @@
 
 }
 
+@media (max-width: 600px) {
+    .Paragraphe-2 {
+        flex-direction: row;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+    
+}
+
     .Titre-2{
 
     margin-right: auto;
@@ -88,7 +112,7 @@
 
     }
 
-    .img-3{
+    .img-3 {
 
     margin-right: auto;
     margin-left: auto;
@@ -99,21 +123,22 @@
     height: 500px;
     margin-left: 250px;
     margin-right: 450px;
+            margin-bottom: 50px;
+
 
   
     }
 
+@media (max-width: 600px) {
+     .img-3{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
 
-
-.img-3{
-
-    width: 450px;
-    height: 700px;
-    border: 2px solid rgb(185, 148, 142);
-    float: None;
-    margin-left: Auto;
-    margin-right: Auto;
-
+    }
+    
 }
 
 .titre-1{ 
@@ -121,11 +146,24 @@
     text-align: left;
     font-size: 30px;
     padding-top: 100px;
+        margin-bottom: 50px;
+
     margin-left: 10px;
     padding-left: 80px;
     color: BLACK;
 
 }    
+
+@media (max-width: 600px) {
+    .titre-1 {
+        flex-direction: row;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+    }
+    
+}
 
 
 
@@ -192,8 +230,23 @@ h6{
     margin-left: 80px;
     max-height: 50px;
     color:rgb(240, 63, 19);
+        margin-bottom: 50px;
+
 
 }      
+
+@media (max-width: 600px) {
+
+    #Title-1{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+
+    }
+    
+}
 
 
 #Title-2{ 
@@ -204,11 +257,23 @@ h6{
     padding-bottom: 5px;
     padding-left: 80px;
     color: BLACK;
+    margin-bottom: 50px;
     
 
 }    
 
 
+@media (max-width: 600px) {
+    #Title-2{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+
+    }
+    
+}
 
 #Paragraphe-5{ 
     
@@ -220,6 +285,19 @@ h6{
     
    
 
+}
+
+@media (max-width: 600px) {
+
+    #Paragraphe-5{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+
+    }
+    
 }
 
 #Button-3{ 
@@ -239,6 +317,20 @@ h6{
     border: 3px solid rgb(225, 84, 62);
 
 }
+@media (max-width: 600px) {
+
+    #Button-3{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+
+    }
+    
+}
+
+
 .Title-2{ 
     
     text-align: left;
@@ -250,6 +342,19 @@ h6{
     color: BLACK;
 
 }      
+
+@media (max-width: 600px) {
+
+    .Title-2{
+        flex-direction: column;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin: 0 auto;
+
+    }
+    
+}
 
 
 
